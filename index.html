@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas botánico microscópico</title>
+<style>
+  :root { --fondo:#f6f5f0; --texto:#1f2a24; --suave:#5d6b62; --borde:#d9ddd4; --acento:#2f7d55; --tarjeta:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --fondo:#141816; --texto:#e7ece8; --suave:#9aa89f; --borde:#2c3530; --acento:#5fbf8b; --tarjeta:#1c221f; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fondo); color:var(--texto); font:17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:56px 16px 64px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+  .bajada { color:var(--suave); margin:0 0 36px; }
+  a.tarjeta { display:block; background:var(--tarjeta); border:1px solid var(--borde); border-radius:12px; padding:20px 22px; color:inherit; text-decoration:none; transition:border-color .15s; }
+  a.tarjeta:hover, a.tarjeta:focus-visible { border-color:var(--acento); }
+  .tarjeta h2 { margin:0 0 4px; font-size:1.25rem; }
+  .tarjeta p { margin:0; color:var(--suave); }
+  .chips { margin-top:12px; display:flex; gap:8px; flex-wrap:wrap; }
+  .chip { font-size:.85rem; border:1px solid var(--borde); border-radius:999px; padding:2px 10px; color:var(--suave); }
+  .abrir { margin-top:14px; color:var(--acento); font-weight:600; }
+  footer { margin-top:40px; color:var(--suave); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Atlas botánico microscópico</h1>
+  <p class="bajada">Preparados de farmacobotánica fotografiados al microscopio y unidos en una sola imagen que se puede recorrer con zoom, del aumento menor al mayor.</p>
+  <a class="tarjeta" href="commelina-epidermis/">
+    <h2>Epidermis de <i>Commelina virginica</i></h2>
+    <p>Estomas, células epidérmicas y cristales en aguja (rafidios).</p>
+    <div class="chips"><span class="chip">4X</span><span class="chip">10X</span><span class="chip">40X</span></div>
+    <div class="abrir">Abrir el visor →</div>
+  </a>
+  <footer>Rueda del mouse o pellizco para acercar; al acercarte aparece la imagen de mayor aumento.</footer>
+</main>
+</body>
+</html>
